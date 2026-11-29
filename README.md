@@ -1,33 +1,30 @@
 # HomeLens — Housing Regression Lab
 
-An explainable housing-regression lab with feature contributions, dataset documentation, and reproducible synthetic or California Housing experiments.
+HomeLens breaks a linear housing estimate into individual feature contributions. The hosted model uses synthetic teaching data. A separate Python experiment lets you evaluate California Housing data when it is available.
 
 **By Solanki Om Narendra · [SOLANKYYY](https://github.com/SOLANKYYY)**
 
-[Original repository](https://github.com/SOLANKYYY/House-Price-Prediction-ML-Project) · [Dataset notes](DATASET.md) · [Deployment](DEPLOYMENT.md) · [Repository settings](REPOSITORY-DETAILS.md)
+**[Open HomeLens and explore a housing estimate](https://homelens-housing-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
 
-## Explore the website
+## Try the experiment
 
-Open `OPEN-HomeLens.html` for the self-contained main page, or serve the complete website:
+1. Change a feature and see how it moves the estimate.
+2. Compare the size and direction of the feature contributions.
+3. Use the saved evaluation to check the synthetic model’s error on its test set.
 
-```powershell
+## Run locally
+
+Open `OPEN-HomeLens.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
+
+```sh
 python -m http.server 8000
 ```
-
-Visit http://localhost:8000/docs/ . The exported model is bundled; Python training is not needed to view the site. No npm installation, API key, database or backend is required.
-
-## What you can do
-
-- The included model uses synthetic teaching data. It does not estimate current property prices.
-- Inspect dataset facts, evidence and limitations.
-- Follow the method from input to output.
-- Read the source snapshots and reproduce supported experiments.
 
 ## Evidence and evaluation
 
 Included SYNTHETIC run: 600 generated records, 480 train / 120 test, MAE 0.1858 target units and R² 0.9400. These are not California Housing results. The real dataset download timed out in the build environment.
 
-New evaluations use scikit-learn 1.8.0. Full metrics and model conditions, where applicable, are recorded in `research/evaluation.json`. New runs are distinct from historical notebook outputs.
+The [saved evaluation](research/evaluation.json) records the scikit-learn run used for these results.
 
 ## Tools and architecture
 
@@ -67,14 +64,14 @@ After editing HTML, CSS, JavaScript or model data, regenerate the one-file previ
 | --- | --- |
 | `docs/` | Deployable website |
 | `docs/logic.js` | Pure calculation functions |
-| `docs/data.js` | Exported model/data or empty configuration |
+| `docs/data.js` | Model coefficients and input settings for the teaching dataset |
 | `scripts/` | Reproduction and standalone-page builder |
 | `research/original/` | Original code/data snapshots |
 | `research/` | Provenance and evaluation notes |
 | `tests/` | Numeric parity and interaction checks |
 | `OPEN-HomeLens.html` | Self-contained main-page preview |
 
-Original root-level code in your GitHub repository is preserved when this kit is copied over it. The supplied source snapshots are in `research/original/`. Run historical code only with its original dependencies; the showcase requirements cover the new exporters.
+Open [the research archive](research/original/) for the original experiment. The [export script](scripts/export_model.py) builds the teaching model and records its evaluation.
 
 ## Interpretation and limitations
 
@@ -90,9 +87,9 @@ Run python scripts/export_model.py --california, then python scripts/build_stand
 
 OLS is unconstrained and can extrapolate implausibly. The interface keeps the raw result visible instead of silently clamping it. Correlated inputs also limit coefficient interpretation.
 
-## Deploy and present
+## Hosting
 
-Deploy `docs` as a static site. Follow [DEPLOYMENT.md](DEPLOYMENT.md), then place the actual deployed URL in the GitHub About panel. Suggested repository name: `homelens-housing-lab`. The name is a suggestion, not a completed rename.
+The hosted site serves the static files in [docs](docs/). The [deployment guide](DEPLOYMENT.md) explains how to publish your own copy.
 
 ## Attribution and licensing
 
