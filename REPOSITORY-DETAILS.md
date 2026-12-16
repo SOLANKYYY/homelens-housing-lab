@@ -1,8 +1,8 @@
 # GitHub repository details
 
-Display name: **HomeLens — Housing Regression Lab**
+Display name: **Housing Price Regression**
 
-Suggested repository name: `homelens-housing-lab`
+Repository name: `housing-price-regression`
 
 Description (paste in About):
 
@@ -18,11 +18,11 @@ In About, keep Deployments enabled. Show Releases or Packages only if you use th
 
 ## Rename after pushing
 
-In the existing GitHub repository, open Settings → General → Repository name. Enter `homelens-housing-lab` and choose Rename. Then, inside your local Git clone:
+In the existing GitHub repository, open Settings → General → Repository name. Enter `housing-price-regression` and choose Rename. Then, inside your local Git clone:
 
 ```powershell
-git remote set-url origin https://github.com/SOLANKYYY/homelens-housing-lab.git
-python scripts/update_repo_links.py homelens-housing-lab
+git remote set-url origin https://github.com/SOLANKYYY/housing-price-regression.git
+python scripts/update_repo_links.py housing-price-regression
 python scripts/build_standalone.py
 git add .
 git commit -m "Update repository links after rename"

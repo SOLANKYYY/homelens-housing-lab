@@ -1,4 +1,4 @@
-# Deploy HomeLens
+# Deploy Housing Regression
 
 1. Copy this kit into a fresh clone of the original repository, then commit and push (commands in START-HERE.md).
 2. Open [Vercel New Project](https://vercel.com/new) and import that GitHub repository.
@@ -21,6 +21,6 @@ python -m http.server 8000
 
 Open http://localhost:8000/docs/ . Ctrl+C stops the local server; it does not stop a Vercel deployment.
 
-Future edits: modify files, regenerate `OPEN-HomeLens.html` if desired, commit and push. A connected Vercel project redeploys on pushes to its configured production branch.
+Future edits: modify files, regenerate `OPEN-housing-price-regression.html` if desired, commit and push. A connected Vercel project redeploys on pushes to its configured production branch.
 
 [Official Vercel static build instructions](https://vercel.com/docs/builds/configure-a-build#skip-build-step)

@@ -1,10 +1,10 @@
 # Housing Price Regression
 
-HomeLens breaks a linear housing estimate into individual feature contributions. The hosted model uses synthetic teaching data. A separate Python experiment lets you evaluate California Housing data when it is available.
+The dashboard breaks a linear housing estimate into individual feature contributions. The hosted model uses synthetic teaching data. A separate Python experiment lets you evaluate California Housing data when it is available.
 
 **By Solanki Om Narendra · [SOLANKYYY](https://github.com/SOLANKYYY)**
 
-**[Open HomeLens and explore a housing estimate](https://homelens-housing-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
+**[Open Housing Regression and explore a housing estimate](https://homelens-housing-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
 
 ## Try the experiment
 
@@ -14,7 +14,7 @@ HomeLens breaks a linear housing estimate into individual feature contributions.
 
 ## Run locally
 
-Open `OPEN-HomeLens.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
+Open `OPEN-housing-price-regression.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
 
 ```sh
 python -m http.server 8000
@@ -69,7 +69,7 @@ After editing HTML, CSS, JavaScript or model data, regenerate the one-file previ
 | `research/original/` | Original code/data snapshots |
 | `research/` | Provenance and evaluation notes |
 | `tests/` | Numeric parity and interaction checks |
-| `OPEN-HomeLens.html` | Self-contained main-page preview |
+| `OPEN-housing-price-regression.html` | Self-contained main-page preview |
 
 Open [the research archive](research/original/) for the original experiment. The [export script](scripts/export_model.py) builds the teaching model and records its evaluation.
 

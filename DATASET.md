@@ -1,4 +1,4 @@
-# HomeLens: dataset and evidence
+# Housing Regression: dataset and evidence
 
 Included SYNTHETIC run: 600 generated records, 480 train / 120 test, MAE 0.1858 target units and R² 0.9400. These are not California Housing results. The real dataset download timed out in the build environment.
 
@@ -16,5 +16,5 @@ OLS is unconstrained and can extrapolate implausibly. The interface keeps the ra
 
 ## Sources
 
-- [Original repository](https://github.com/SOLANKYYY/House-Price-Prediction-ML-Project)
+- [Original repository](https://github.com/SOLANKYYY/housing-price-regression)
 - [scikit-learn California Housing](https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset)
