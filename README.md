@@ -1,4 +1,4 @@
-# HomeLens — Housing Regression Lab
+# Housing Price Regression
 
 HomeLens breaks a linear housing estimate into individual feature contributions. The hosted model uses synthetic teaching data. A separate Python experiment lets you evaluate California Housing data when it is available.
 
